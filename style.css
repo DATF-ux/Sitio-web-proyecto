@@ -1,0 +1,78 @@
+
+/*Fondo*/
+.Fondo{
+    background-image: url("img/Fondo.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/*EL CBTIS...*/
+.Cosa{
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    border-radius: 10px;
+}
+.Cosa p{
+   text-align: justify;
+    color: rgb(0, 0, 0);
+}
+#Titulo{
+    color: rgb(255, 255, 255);
+    background-color: rgb(115, 92, 248);
+    padding: 50px;
+    border-radius: 10px;
+}
+/*Introducción cuadro morado*/
+.H{
+    color: rgb(111, 195, 243);
+    border: 20px rgb(157, 142, 243);
+    background-color: rgb(132, 113, 241);
+    padding: 20px;
+    width: 150px;
+    height: 10px;
+    border-radius: 10px;
+}
+/*Fotografías todo lo de alinear*/
+.Alinear{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.Alinear img{
+    width: 200px;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
+.Alinear a{
+    width: 250px;
+    height: 250px;
+    display: block;
+    overflow: hidden;
+}
+.Alinear a img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.Mundo-img{
+    width: 500px;
+    height: 500px;
+    padding: 10px;
+}
+.Mundo{
+   text-align: center;
+   padding: 20px;
+}
+/*Botones*/
+#Siguiente, #Desarrollo, #Conclusión, #Anterior, #Fotografías{
+    background-color: rgb(129, 89, 241);
+    color: rgb(0, 0, 0);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
